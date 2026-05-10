@@ -1,1 +1,9 @@
-ply
+# RetroASM - Compiler Construction Project
+# CS4031 - FAST Karachi
+
+# Core Python standard library only - no external dependencies required!
+# Python 3.9+ recommended
+
+# Optional: for GUI support (if implemented later)
+# tkinter is included with Python on most systems
+
